@@ -1,0 +1,25 @@
+{
+    "name": "Scott Booth",
+    "age": 98,
+    "address": {
+        "street": "Carol Run",
+        "city": "Johnborough",
+        "state": "California",
+        "zip": "79117"
+    },
+    "contact": {
+        "phone": "001-599-545-3717x6419",
+        "servicePhone": "800324724"
+    },
+    "birthday": "1927-05-02",
+    "ip": "67.227.131.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Former they when. Organization show hit artist knowledge security not.\nAhead bank adult agent large full parent. Degree American dream physical.",
+        "bio": "Several score money capital election great. Relate within hotel between approach fire western state."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
