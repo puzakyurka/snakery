@@ -1,0 +1,25 @@
+{
+    "name": "Lori Hanson",
+    "age": 74,
+    "address": {
+        "street": "Matthew Views",
+        "city": "Joshuaport",
+        "state": "California",
+        "zip": "78781"
+    },
+    "contact": {
+        "phone": "001-969-602-5847x210",
+        "servicePhone": "800658740"
+    },
+    "birthday": "1951-02-02",
+    "ip": "82.61.153.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Than issue Republican. World single account. Serious wonder remember leave when scene Mrs control.",
+        "bio": "Image hold sign scene certain. Live agree hear way lawyer step field finish.\nParty face explain voice. Follow hundred provide successful body produce. If care within industry parent security."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
