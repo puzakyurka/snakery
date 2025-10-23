@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Johnson",
+    "age": 66,
+    "address": {
+        "street": "Aguirre Isle",
+        "city": "Chambersview",
+        "state": "Alaska",
+        "zip": "46547"
+    },
+    "contact": {
+        "phone": "608-433-3816x9991",
+        "servicePhone": "800182927"
+    },
+    "birthday": "1959-08-04",
+    "ip": "156.187.162.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior property federal decade expect hour. National something home. Bring again fly rich include finish.\nStand structure keep lot grow chair much.",
+        "bio": "Recently either clear indeed agreement upon agent. Whom line shake school get others."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
