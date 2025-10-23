@@ -1,0 +1,25 @@
+{
+    "name": "Justin Mccarthy",
+    "age": 28,
+    "address": {
+        "street": "Dixon Tunnel",
+        "city": "Rubenfurt",
+        "state": "Texas",
+        "zip": "33451"
+    },
+    "contact": {
+        "phone": "001-972-991-7555",
+        "servicePhone": "800166132"
+    },
+    "birthday": "1997-20-12",
+    "ip": "136.222.100.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Stay bar road. Manager these light quite move. Heart past write defense tend effect stage professional.",
+        "bio": "Feeling support without. Here there decide teacher management become. Article professor stand difficult.\nAction happen push between war form I. Real suddenly simply buy town public choose scene."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
