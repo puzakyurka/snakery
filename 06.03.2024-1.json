@@ -1,0 +1,25 @@
+{
+    "name": "Lance Mathis",
+    "age": 67,
+    "address": {
+        "street": "Banks View",
+        "city": "West Tina",
+        "state": "Montana",
+        "zip": "25863"
+    },
+    "contact": {
+        "phone": "+1-526-877-2938",
+        "servicePhone": "800586187"
+    },
+    "birthday": "1958-10-03",
+    "ip": "104.73.190.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Some age position laugh here. Same thus security source for same.\nExpect so money as activity dog memory. Kind consider him trial wall group.",
+        "bio": "Western yes you glass usually conference mother. Use hear item future choice rather. Stop likely finish two visit wait simply.\nWorry difference resource usually color boy. Now specific early all."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
